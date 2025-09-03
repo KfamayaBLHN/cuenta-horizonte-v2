@@ -28,12 +28,8 @@ export default props => {
               <p>Puedes acumular un máximo de 10,000 puntos al mes, que podrás canjear para 
                 pagar tu Tarjeta de Crédito o usarlos como cashback en tu Cuenta Horizonte.</p>
             </Accordion.Item>
-
-            <Accordion.Item label="¿Tengo retiros gratis en ATM?" index={3}>
-              <p>Con tu Tarjeta de Débito Dorada tienes 6 retiros gratis al mes en la red de ATM Visa.</p>
-            </Accordion.Item>
             
-            <Accordion.Item label="¿Qué gestiones puedes hacer desde Bancanet?" index={4}>
+            <Accordion.Item label="¿Qué gestiones puedes hacer desde Bancanet?" index={3}>
               <p>Bancanet es nuestra banca electrónica, donde podrás realizar gestiones bancarias desde tu celular o computadora.
               <br></br>Entre las gestiones que puedes realizar están:</p>
               <ul>
